@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Atelier — Creative Portfolio</title>
-<meta name="description" content="A creative portfolio — selected work across brand, design and direction." />
+<title>Stephen Haggard — Software Engineer</title>
+<meta name="description" content="Stephen Haggard — software engineer. Selected work in automation, data tooling and developer utilities." />
 
 <!-- Fonts: refined high-contrast serif (Cormorant Garamond) + clean grotesque (Hanken Grotesk) -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,8 +54,8 @@
   .nav{ display:flex; align-items:center; justify-content:space-between; gap:2rem; color:var(--paper); }
   .brand{
     font-family:var(--serif);
-    font-size:1.5rem; font-weight:500; letter-spacing:.42em;
-    text-indent:.42em; /* compensate trailing letter-spacing */
+    font-size:1.2rem; font-weight:500; letter-spacing:.16em;
+    text-indent:.16em;
     text-transform:uppercase;
   }
   .nav-links{ display:flex; gap:2.4rem; list-style:none; }
@@ -157,6 +157,11 @@
   .project .arrow{ display:none; }
   .project:hover{ padding-left:1.4rem; }
   .project:hover .name{ color:var(--gold); font-style:italic; }
+  .project .ext{ font-style:normal; color:var(--gold); font-size:.5em; vertical-align:.5em; margin-left:.35em; opacity:0; transform:translate(-5px,0); transition:opacity .4s var(--ease), transform .4s var(--ease); }
+  .project:hover .ext{ opacity:1; transform:none; }
+  .project.static{ cursor:default; }
+  .project.static:hover{ padding-left:0; }
+  .project.static:hover .name{ color:var(--ink); font-style:normal; }
 
   /* ---------- Contact / footer ---------- */
   .contact{
@@ -211,7 +216,7 @@
   <!-- ============ HEADER ============ -->
   <header>
     <nav class="nav wrap">
-      <a href="#" class="brand reveal d1">Atelier</a>
+      <a href="#" class="brand reveal d1">Stephen Haggard</a>
       <ul class="nav-links">
         <li class="reveal d2"><a href="#intro">About</a></li>
         <li class="reveal d2"><a href="#work">Work</a></li>
@@ -224,8 +229,8 @@
   <!-- ============ HERO ============ -->
   <section class="hero">
     <div class="wrap">
-      <p class="eyebrow hero-label reveal d2">No. 01 &nbsp;✦&nbsp; Creative Portfolio</p>
-      <h1 class="reveal d3">Creative work built around<br>story, <em>craft</em> &amp; intent.</h1>
+      <p class="eyebrow hero-label reveal d2">No. 01 &nbsp;✦&nbsp; Software Engineer</p>
+      <h1 class="reveal d3">Software built around<br>clarity, <em>craft</em> &amp; intent.</h1>
     </div>
     <div class="scroll-cue reveal d5">
       Scroll
@@ -238,8 +243,8 @@
     <div class="wrap intro-grid">
       <p class="eyebrow io">Introduction</p>
       <div class="io">
-        <p class="lead">In a landscape where everyone is competing for attention, standing out takes more than noise.</p>
-        <p class="body">It takes a clear point of view, considered craft, and work built around the people it's actually for. I'm a [your discipline] helping brands and teams turn ideas into things worth remembering — from first concept to the final detail.</p>
+        <p class="lead">The best software gets out of the way — it solves the problem and earns its keep quietly.</p>
+        <p class="body">I'm a software engineer who likes building practical tools that save people real time. My recent work spans automation, data auditing, and search utilities, with a focus on writing code that's reliable, readable, and easy to maintain.</p>
       </div>
     </div>
   </section>
@@ -249,24 +254,29 @@
     <div class="wrap">
       <div class="work-head io">
         <h2>Selected Work</h2>
-        <span class="count">2023 — 2026</span>
+        <span class="count">2022 — 2026</span>
       </div>
 
-      <a class="project io" href="#">
+      <a class="project io" href="https://github.com/spe-salvi/accommodation-audit" target="_blank" rel="noopener">
         <span class="num">01</span>
-        <span class="name">Project Title One</span>
-        <span class="cat">Brand Identity</span>
+        <span class="name">Accommodation Audit<em class="ext">↗</em></span>
+        <span class="cat">Audit Tool — 2026</span>
       </a>
-      <a class="project io" href="#">
+      <a class="project io" href="https://github.com/spe-salvi/delete-inactive-enrollments" target="_blank" rel="noopener">
         <span class="num">02</span>
-        <span class="name">Project Title Two</span>
-        <span class="cat">Web &amp; Digital</span>
+        <span class="name">Delete Inactive Enrollments<em class="ext">↗</em></span>
+        <span class="cat">Automation — 2026</span>
       </a>
-      <a class="project io" href="#">
+      <a class="project io" href="https://github.com/spe-salvi/string-search" target="_blank" rel="noopener">
         <span class="num">03</span>
-        <span class="name">Project Title Three</span>
-        <span class="cat">Art Direction</span>
+        <span class="name">Canvas String Search<em class="ext">↗</em></span>
+        <span class="cat">Search Utility — 2025</span>
       </a>
+      <div class="project static io">
+        <span class="num">04</span>
+        <span class="name">Diabetic Emergency Toolkit</span>
+        <span class="cat">Toolkit — 2022</span>
+      </div>
     </div>
   </section>
 
@@ -275,14 +285,13 @@
     <div class="wrap">
       <p class="eyebrow io">Get in touch</p>
       <h2 class="io">Let's make something<br><em>worth remembering.</em></h2>
-      <a class="contact-mail io" href="mailto:hello@yourname.com">hello@yourname.com</a>
+      <a class="contact-mail io" href="mailto:c.stephen.haggard@gmail.com">c.stephen.haggard@gmail.com</a>
 
       <div class="foot io">
-        <span>© 2026 — Your Name</span>
+        <span>© 2026 — Stephen Haggard</span>
         <div class="socials">
-          <a href="#">Instagram</a>
-          <a href="#">LinkedIn</a>
-          <a href="#">Behance</a>
+          <a href="https://github.com/spe-salvi" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/stephen-haggard" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </div>
