@@ -163,7 +163,14 @@
   .project.static:hover{ padding-left:0; }
   .project.static:hover .name{ color:var(--ink); font-style:normal; }
 
-  /* ---------- Contact / footer ---------- */
+  .project-note{ padding:0 0 2.1rem; margin-top:-.6rem; color:var(--muted); max-width:62ch; font-size:1rem; }
+.project-note p + p{ margin-top:.6rem; }
+.project-note .small{ font-size:.85rem; }
+.project-note a{ color:var(--gold); border-bottom:1px solid var(--line); }
+.project-note a:hover{ border-color:var(--gold); }
+.project-note{ border-bottom:1px solid var(--line); padding-left:calc(2rem + 2ch); }
+
+/* ---------- Contact / footer ---------- */
   .contact{
     background:var(--ink); color:var(--paper);
     padding-block:7rem 3rem;
@@ -244,7 +251,7 @@
       <p class="eyebrow io">Introduction</p>
       <div class="io">
         <p class="lead">The best software gets out of the way — it solves the problem and earns its keep quietly.</p>
-        <p class="body">I'm a software engineer who likes building practical tools that save people real time. My recent work spans automation, data auditing, and search utilities, with a focus on writing code that's reliable, readable, and easy to maintain.</p>
+        <p class="body">I'm a software engineer who likes building practical tools that save people real time. My recent work is a dashboard that brings 20 Canvas LMS automation tools into one place, with a focus on writing code that's reliable, readable, and easy to maintain.</p>
       </div>
     </div>
   </section>
@@ -254,29 +261,18 @@
     <div class="wrap">
       <div class="work-head io">
         <h2>Selected Work</h2>
-        <span class="count">2022 — 2026</span>
+        <span class="count">2026</span>
       </div>
 
-      <a class="project io" href="https://github.com/spe-salvi/accommodation-audit" target="_blank" rel="noopener">
-        <span class="num">01</span>
-        <span class="name">Accommodation Audit<em class="ext">↗</em></span>
-        <span class="cat">Audit Tool — 2026</span>
-      </a>
-      <a class="project io" href="https://github.com/spe-salvi/delete-inactive-enrollments" target="_blank" rel="noopener">
-        <span class="num">02</span>
-        <span class="name">Delete Inactive Enrollments<em class="ext">↗</em></span>
-        <span class="cat">Automation — 2026</span>
-      </a>
-      <a class="project io" href="https://github.com/spe-salvi/string-search" target="_blank" rel="noopener">
-        <span class="num">03</span>
-        <span class="name">Canvas String Search<em class="ext">↗</em></span>
-        <span class="cat">Search Utility — 2025</span>
-      </a>
-      <div class="project static io">
-        <span class="num">04</span>
-        <span class="name">Diabetic Emergency Toolkit</span>
-        <span class="cat">Toolkit — 2022</span>
-      </div>
+      <a class="project io" href="https://cetl-dashboard-demo.onrender.com" target="_blank" rel="noopener">
+<span class="num">01</span>
+<span class="name">CETL Dashboard<em class="ext">↗</em></span>
+<span class="cat">Live Demo — 2026</span>
+</a>
+<div class="project-note io">
+<p>One web dashboard for 20 Canvas LMS automation tools. FastAPI and React, with background jobs that stream live progress, about 2,700 backend and 700 frontend tests. The demo runs against a built-in fake university, so none of the data is real.</p>
+<p class="small"><a href="https://github.com/spe-salvi/cetl-dashboard" target="_blank" rel="noopener">Source on GitHub ↗</a> &nbsp;·&nbsp; Hosted on a free tier: the first load can take up to a minute to wake.</p>
+</div>
     </div>
   </section>
 
